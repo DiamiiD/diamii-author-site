@@ -13,3 +13,23 @@
 .portrait-frame:before{top:-19px}.portrait-frame:after{bottom:-19px}
 .portrait-frame img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border:1px solid #244a70}
 @media(max-width:760px){.portrait-frame{max-width:280px;margin:0 auto}}
+
+/* Expanded 49-title library */
+.library-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 15px;flex-wrap:wrap}
+.library-search{display:flex;align-items:center;gap:10px;min-width:min(100%,330px);flex:1;max-width:480px;border:1px solid #29425f;background:#080e19;padding:0 15px;color:#83caff}
+.library-search span{font-size:25px}.library-search input{width:100%;padding:14px 0;border:0;outline:0;background:transparent;color:#eaf4ff;font:13px 'DM Sans',sans-serif}
+.library-search input::placeholder{color:#778ba4}
+.library-filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-button{border:1px solid #29425f;background:#0b1422;color:#a9bdd4;padding:11px 15px;border-radius:3px;font:600 10px 'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
+.filter-button.active,.filter-button:hover{background:#15365a;border-color:#4a9fe9;color:#e8f5ff}
+.filter-button span{color:#7fc3ff;margin-left:5px}
+.library-count{font-size:11px;color:#8296ae;letter-spacing:1px;margin:0 0 22px}
+.library-grid{align-items:start}
+.library-card[hidden]{display:none}
+.library-card .cover{min-height:265px}
+.library-card .cover strong{max-width:95%;overflow-wrap:anywhere;font-size:clamp(21px,2.3vw,31px)}
+.library-card .book-info{min-height:85px}
+.library-card .book-info h3{margin-top:7px}
+.no-books{padding:35px;text-align:center;color:#a9bdd4;border:1px dashed #29425f}
+.library-note{margin-top:34px;padding:20px 24px;background:#0d1422;border-left:2px solid #438ed1;color:#91a6bf;font-size:12px;line-height:1.8}
+@media(max-width:760px){.library-toolbar{align-items:stretch}.library-search{max-width:none}.library-filters{width:100%}.filter-button{flex:1;padding:10px 8px}.library-card .cover{min-height:205px}}
