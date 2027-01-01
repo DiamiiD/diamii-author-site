@@ -6,3 +6,10 @@
 
 /* Gothic butterfly-and-vine artwork is the main hero backdrop. */
 .hero-art{display:none}
+
+/* Diamii's author portrait */
+.portrait-frame{position:relative;max-width:340px;padding:10px;border:1px solid #397fc2;background:linear-gradient(145deg,#10213a,#05070d);box-shadow:0 0 0 4px #0b1422,0 0 32px #1768b866,0 0 70px #071a38}
+.portrait-frame:before,.portrait-frame:after{content:"✦  🦋  ✦";position:absolute;z-index:2;color:#8ccaff;font-size:18px;letter-spacing:9px;text-shadow:0 0 12px #218cff;left:50%;transform:translateX(-50%);white-space:nowrap}
+.portrait-frame:before{top:-19px}.portrait-frame:after{bottom:-19px}
+.portrait-frame img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border:1px solid #244a70}
+@media(max-width:760px){.portrait-frame{max-width:280px;margin:0 auto}}
