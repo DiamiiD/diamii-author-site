@@ -44,3 +44,13 @@
 .cover.real-cover{padding:0;border:1px solid #ffffff22;background:#05070d}
 .cover.real-cover:before{display:none}
 .cover.real-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+
+/* Book publication status labels */
+.status-badge{display:inline-block;margin-top:9px;padding:5px 9px;border:1px solid #35516e;border-radius:2px;font:700 9px 'DM Sans',sans-serif;letter-spacing:1.1px;text-transform:uppercase}
+.status-completed{color:#9de6b4;background:#10251c;border-color:#397b50}
+.status-ongoing{color:#91d2ff;background:#10243a;border-color:#3676aa}
+.status-coming-soon{color:#e2c1ff;background:#261638;border-color:#75499a}
+.library-card .book-info{padding-bottom:14px}
+.library-filters{gap:7px}
+@media(max-width:760px){.library-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
